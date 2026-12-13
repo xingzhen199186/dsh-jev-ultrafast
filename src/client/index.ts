@@ -21,9 +21,11 @@
  */
 import { createElement, useCallback, useEffect, useState, type CSSProperties, type ReactNode } from 'react'
 import type { Context as ClientContext } from '@deepseek-ai/cordis'
-// Type-only: activates the settings-section slot these packages declare, the
-// `slots` service the renderer provides, and the config-form service.
-import type {} from '@deepseek-ai/dsh-client-ui-settings-plugins/client'
+// Type-only: activates the settings-section slot, the `slots` service the renderer
+// provides, and the config-form service. The package that used to declare the section
+// (`dsh-client-ui-settings-plugins`) was removed in DSH 0.3; ui-settings-general owns
+// `settings.section` now, so its types are the ones that have to be loaded.
+import type {} from '@deepseek-ai/dsh-client-ui-settings-general/client'
 import type {} from '@deepseek-ai/dsh-client-ui-settings/client'
 import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 import { decisionProvider, resolveDecisionRoute } from '../decision/providers'

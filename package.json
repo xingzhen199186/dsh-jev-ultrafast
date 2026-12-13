@@ -50,26 +50,26 @@
     "prepare": "tsdown && node scripts/build-info.mjs"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "^4.1.0",
-    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.2-rc.3 <0.3.0-0",
-    "@deepseek-ai/dsh-client-ui-settings": ">=0.2.2-rc.3 <0.3.0-0",
-    "@deepseek-ai/dsh-client-ui-settings-plugins": ">=0.2.2-rc.3 <0.3.0-0",
-    "@deepseek-ai/dsh-credentials": ">=0.2.2-rc.3 <0.3.0-0",
-    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.3 <0.3.0-0",
-    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.3 <0.3.0-0",
+    "@deepseek-ai/cordis": "^4.2.0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-settings-general": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-credentials": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.1 <0.4.0-0",
     "@deepseek-ai/schemastery": "^3.18.2",
     "@types/node": "^22.20.1",
-    "@types/react": "^18.3.12",
-    "react": "^18.3.1",
+    "@types/react": "~19.3",
+    "react": "^19.3.1",
     "tsdown": "^0.22.14",
     "typescript": "^5.9.3",
     "vitest": "^3.2.7"
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
-    "@deepseek-ai/dsh-credentials": ">=0.1.7-rc.2 <0.3.0-0",
-    "@deepseek-ai/dsh-llm": ">=0.1.7-rc.2 <0.3.0-0",
-    "@deepseek-ai/dsh-tools": ">=0.1.7-rc.2 <0.3.0-0",
+    "@deepseek-ai/dsh-credentials": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.3.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.1 <0.4.0-0",
     "@deepseek-ai/schemastery": "^3.18.2"
   },
   "pnpm": {
@@ -83,13 +83,12 @@
     },
     "client": {
       "platform": "web",
-      "inject": [
-        "@deepseek-ai/dsh-client-ui-settings-plugins"
-      ]
+      "inject": []
     }
   },
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.3.0-rc.1"
   },
   "packageManager": "pnpm@11.7.0",
   "license": "MIT",
