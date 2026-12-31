@@ -1,6 +1,6 @@
 {
   "name": "dsh-jev-ultrafast",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Drive a browser from one natural-language goal: TypeSafe Jev picks the next operation and target from an indexed element table, so a DeepSeek Harness session spends one tool call instead of one turn per click.",
   "keywords": [
     "dsh",

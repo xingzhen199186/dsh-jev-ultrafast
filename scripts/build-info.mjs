@@ -1,9 +1,10 @@
 /**
  * Write build-info.json: which build a tarball holds, for when the version number cannot say.
  *
- * The plugin's version is fixed at 0.1.0 by the reader's own rule, so two tarballs built from
- * different sources share a version and a file name, and rebuilding one in place leaves the
- * installed copies looking identical from the outside. This file is what tells them apart
+ * The plugin's version number has often stayed unchanged between builds (it was fixed at 0.1.0
+ * by the reader's own rule for months), so two tarballs built from different sources can share
+ * a version and a file name, and rebuilding one in place leaves the installed copies looking
+ * identical from the outside. This file is what tells them apart
  * after the fact: open `node_modules/dsh-jev-ultrafast/build-info.json` (it is not a subpath
  * export, so read the file rather than importing it) and compare `commit`, `dirty` and
  * `builtAt` against the build you meant to install.
